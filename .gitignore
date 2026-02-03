@@ -1,0 +1,27 @@
+# MATLAB/Octave specific
+*.asv
+*.bak
+*.fig
+*.log
+*.m~
+*.mat
+*.orig
+*.tmp
+
+# Ignore data files that can be regenerated or are too large
+DataSet/
+
+# Results and output folders
+results/
+
+# Editor/OS specific
+.DS_Store
+.vscode/
+Thumbs.db
+
+# Documents
+BCI4NAT seminar report instructions.pdf
+New Text Document (2).txt
+New Text Document.txt
+Prompt.txt
+TaskOverview.txt
